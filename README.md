@@ -60,6 +60,7 @@ claude --plugin-dir ./tokenwise
 
 - **Route the model.** Cheap models for reading and searching, mid-tier by default, the top tier only for the hard tenth of the work. Low effort first; fast mode only for deadlines.
 - Worked example: [Model routing, worked end to end](examples/model-routing-walkthrough.md) — tiers, escalation triggers, and a copy-paste routing prompt.
+- Worked example: [TTFT vs TPOT — budget latency before you route](examples/ttft-vs-tpot-latency-budget.md) — why short answers and long answers want different models, with the crossover math.
 - **Clean the context.** Stable content first, changing values last. Never switch models mid-session. Keep memory under 200 lines. Let subagents do the reading.
 - **Kill the retries.** Plan before editing. Define done as checks that can pass or fail. Verify with a real run. Label every claim.
 
