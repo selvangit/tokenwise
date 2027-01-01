@@ -62,6 +62,7 @@ claude --plugin-dir ./tokenwise
 - Worked example: [Model routing, worked end to end](examples/model-routing-walkthrough.md) — tiers, escalation triggers, and a copy-paste routing prompt.
 - Worked example: [TTFT vs TPOT — budget latency before you route](examples/ttft-vs-tpot-latency-budget.md) — why short answers and long answers want different models, with the crossover math.
 - Worked example: [Effort levels have a budget too](examples/effort-level-budget.md) — match low/medium/high/xhigh/max to task uncertainty, and spend high effort on verification, not first drafts.
+- Worked example: [Prompt caching — stable first, volatile last](examples/prompt-caching-prefix-budget.md) — the prefix rule, cache breakers, and break-even math for a repeated prompt opening.
 - **Clean the context.** Stable content first, changing values last. Never switch models mid-session. Keep memory under 200 lines. Let subagents do the reading.
 - Worked example: [MCP servers have a token budget too](examples/mcp-tool-budget.md) — audit connected servers, disable the unused, scope the rest.
 - **Kill the retries.** Plan before editing. Define done as checks that can pass or fail. Verify with a real run. Label every claim.
